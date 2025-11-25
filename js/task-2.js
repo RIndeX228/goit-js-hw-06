@@ -1,16 +1,17 @@
 class Storage {
+  #items;
 constructor(array) {
-  this.items = array
+  this.#items = array
 };
 getItems() {
-  return this.items;
+  return this.#items;
 };
 addItem(item) {
-  this.items.push(item);
+  this.#items.push(item);
 };
 removeItem(item) {
-  if (this.items.indexOf(item) > -1) {
-  this.items.splice(this.items.indexOf(item), 1);
+  if (this.#items.indexOf(item) > -1) {
+  this.#items.splice(this.#items.indexOf(item), 1);
   }
 }
 };
